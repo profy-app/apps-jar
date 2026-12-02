@@ -24,7 +24,7 @@ You can create a shareable discount link in Shopify by following these steps:
 4. A popup will appear displaying the shareable discount link along with a QR code that you can use to promote the discount.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*df4UitPD99Idkr9NX1aEtw.png" data-zoom-src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*df4UitPD99Idkr9NX1aEtw.png" alt="Visibility settings" loading="lazy"
+  <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*df4UitPD99Idkr9NX1aEtw.png" data-zoom-src="https://miro.medium.com/v2/format:webp/1*df4UitPD99Idkr9NX1aEtw.png" alt="Visibility settings" loading="lazy"
     decoding="async">
   <figcaption>Shopify admin option to create sharable discount link</figcaption>
 </figure>
