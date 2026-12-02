@@ -127,7 +127,12 @@ You can configure the banner placement from the **Visibility Settings** tab.
 
 You can further customize the banner’s position by adding the app block through the Shopify theme editor and placing it in your preferred section.
 
-[https://youtu.be/TRsiswiiWlg?si=pALJA0jnQzHlbq23&t=40](https://youtu.be/TRsiswiiWlg?si=pALJA0jnQzHlbq23&t=40)
+<figure>
+  <iframe width="100%" height="415" src="https://youtu.be/TRsiswiiWlg?si=pALJA0jnQzHlbq23&t=40" title="Adding app block to theme" frameborder="0" loading="lazy" fetchpriority="low"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <figcaption>Adding app block to theme</figcaption>
+</figure>
 
 ### Final Result
 
