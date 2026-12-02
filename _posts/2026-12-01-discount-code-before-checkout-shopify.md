@@ -24,7 +24,7 @@ You can create a shareable discount link in Shopify by following these steps:
 4. A popup will appear displaying the shareable discount link along with a QR code that you can use to promote the discount.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*df4UitPD99Idkr9NX1aEtw.png" data-zoom-src="https://miro.medium.com/v2/format:webp/1*df4UitPD99Idkr9NX1aEtw.png" alt="Visibility settings" loading="lazy"
+  <img src="/assets/blog/coupon-code-before-checkout/shareable-discount-link.webp" data-zoom-src="https://miro.medium.com/v2/format:webp/1*df4UitPD99Idkr9NX1aEtw.png" alt="Shareable discount link" loading="lazy"
     decoding="async">
   <figcaption>Shopify admin option to create sharable discount link</figcaption>
 </figure>
@@ -65,7 +65,7 @@ Navigate to the app’s **Home** page and click the **Create New Banner** button
 For banner placement, select **Top/Bottom Bar** if you want to promote a sitewide coupon code across all pages of your store. This is ideal for discounts that are applicable to all products.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*cHqeAVbiz22J56YZs-KA8w.png" alt="Top Placement" loading="lazy"
+  <img src="/assets/blog/coupon-code-before-checkout/top-placement.webp" data-zoom-src="https://miro.medium.com/v2/format:webp/1*cHqeAVbiz22J56YZs-KA8w.png" alt="Top Placement" loading="lazy"
     decoding="async">
   <figcaption>Top Placement</figcaption>
 </figure>
@@ -73,7 +73,7 @@ For banner placement, select **Top/Bottom Bar** if you want to promote a sitewid
 To display the coupon code banner in a specific section of a page, such as the product page, select **Inside Page Section** as the banner placement.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*DePHzDQ9syWU_oBnJb0xGA.png" alt="Inside Page Section Placement" loading="lazy"
+  <img src="/assets/blog/coupon-code-before-checkout/inside-page-section-placement.webp" data-zoom-src="https://miro.medium.com/v2/format:webp/1*DePHzDQ9syWU_oBnJb0xGA.png" alt="Inside Page Section Placement" loading="lazy"
     decoding="async">
   <figcaption>Inside Page Section Placement</figcaption>
 </figure>
@@ -81,7 +81,7 @@ To display the coupon code banner in a specific section of a page, such as the p
 Select **Coupon Code** from the available banner types to create a coupon code banner.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*wIA14FXfxbgKXFn3_vE8PQ.png" alt="Option selection" loading="lazy"
+  <img src="/assets/blog/coupon-code-before-checkout/coupon-code-option.webp" data-zoom-src="https://miro.medium.com/v2/format:webp/1*wIA14FXfxbgKXFn3_vE8PQ.png" alt="Option selection" loading="lazy"
     decoding="async">
   <figcaption>Option selection</figcaption>
 </figure>
@@ -93,7 +93,7 @@ In the **Banner Setup** tab, select the discount code you want to associate with
 You can also customize the confirmation message displayed when customers click the coupon code using the **Coupon Copied Message** field.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*bkfwp-7GjOmrmRTEUwUF8Q.png" alt="Banner configuration" loading="lazy"
+  <img src="/assets/blog/coupon-code-before-checkout/banner-configuration.webp" data-zoom-src="https://miro.medium.com/v2/format:webp/1*bkfwp-7GjOmrmRTEUwUF8Q.png" alt="Banner configuration" loading="lazy"
     decoding="async">
   <figcaption>Banner configuration</figcaption>
 </figure>
@@ -101,7 +101,7 @@ You can also customize the confirmation message displayed when customers click t
 ### **Displaying the Coupon Banner on Eligible Product Pages**
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*aVDZ9uejF6IlBllVUuIP-g.png" alt="Banner Targeting Setup" loading="lazy"
+  <img src="/assets/blog/coupon-code-before-checkout/banner-targeting.webp" data-zoom-src="https://miro.medium.com/v2/format:webp/1*aVDZ9uejF6IlBllVUuIP-g.png" alt="Banner Targeting Setup" loading="lazy"
     decoding="async">
   <figcaption>Banner Targeting Setup</figcaption>
 </figure>
@@ -115,7 +115,7 @@ This ensures customers see relevant discount offers and avoids confusion caused 
 ### Controlling coupon banner placement
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*q_PbSlF-Cihoyhf3qzO_qg.png" alt="Visibility Settings" loading="lazy"
+  <img src="/assets/blog/coupon-code-before-checkout/visibility-settings.webp" data-zoom-src="https://miro.medium.com/v2/format:webp/1*q_PbSlF-Cihoyhf3qzO_qg.png" alt="Visibility Settings" loading="lazy"
     decoding="async">
   <figcaption>Visibility Settings</figcaption>
 </figure>
@@ -134,7 +134,7 @@ You can further customize the banner’s position by adding the app block throug
 Once the coupon code banner is configured and activated, it will appear on your Shopify storefront in the selected placement. Customers can click the banner to **automatically apply the discount code** to their cart on eligible product pages.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*Qn5LXoulrtfSw5DMaDEI6g.png" alt="Product page with Coupon code banner" loading="lazy"
+  <img src="/assets/blog/coupon-code-before-checkout/final-result.webp" data-zoom-src="https://miro.medium.com/v2/format:webp/1*Qn5LXoulrtfSw5DMaDEI6g.png" alt="Product page with Coupon code banner" loading="lazy"
     decoding="async">
   <figcaption>Product page with Coupon code banner</figcaption>
 </figure>
